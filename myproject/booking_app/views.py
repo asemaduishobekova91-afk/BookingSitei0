@@ -51,7 +51,7 @@ class LogoutView(generics.GenericAPIView):
             token.blacklist()
             return Response(status=status.HTTP_205_RESET_CONTENT)
         except Exception:
-            return Response(status=status.HTTP_400_BAD_REQUEST)cd
+            return Response(status=status.HTTP_400_BAD_REQUEST)
 
 class UserProfileListAPIView(generics.ListAPIView):
     queryset = UserProfile.objects.all()
